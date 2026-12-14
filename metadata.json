@@ -1,0 +1,6 @@
+{
+  "name": "EasyRead",
+  "description": "Smart label reader that captures printed text, enlarges it clearly, and reads it aloud on-device for accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
